@@ -1,2 +1,2 @@
-linked_list: LinkedList.c Common/Node.c test_ll.c
-	gcc LinkedList.c Common/Node.c test_ll.c -o a.out
+lists: Lists/LinkedList.c Lists/Stack.c Common/Node.c Lists/test_lists.c
+	gcc Lists/LinkedList.c Lists/Stack.c Common/Node.c Lists/test_lists.c -o Lists/test_lists.out

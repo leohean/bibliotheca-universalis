@@ -1,7 +1,7 @@
 #ifndef LINKEDLIST_H
 #define LINKEDLIST_H
 
-#include "Common/Node.h"
+#include "../Common/Node.h"
 
 typedef struct LinkedList{
     Node *head;
