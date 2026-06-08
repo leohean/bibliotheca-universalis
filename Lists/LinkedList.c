@@ -109,3 +109,16 @@ void remove_node_ll(LinkedList *linked_list, int index)
     linked_list->length -= 1;
 }
 
+void * retrieve_ll(struct LinkedList *linked_list, int index)
+{
+    Node *cursor = iterate_ll(linked_list, index);
+    if (cursor)
+    {
+        return cursor->data;
+    }
+    else
+    {
+        return NULL;
+    }
+}
+

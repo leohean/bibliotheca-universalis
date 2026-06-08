@@ -9,6 +9,7 @@ typedef struct LinkedList{
 
     void (*insert) (struct LinkedList *linked_list, int index, void *data, unsigned long size);
     void (*remove) (struct LinkedList *linked_list, int index);
+    void * (*retrieve) (struct LinkedList *linked_list, int index);
 }LinkedList;
 
 LinkedList linked_list_constructor(void);
