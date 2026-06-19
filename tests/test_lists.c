@@ -1,6 +1,7 @@
-#include "LinkedList.h"
-#include "Queue.h"
-#include "Stack.h"
+#include "../Lists/LinkedList.h"
+#include "../Lists/CircularLinkedList.h"
+#include "../Lists/Queue.h"
+#include "../Lists/Stack.h"
 
 #include <string.h>
 #include <stdio.h>
@@ -15,6 +16,17 @@ int main()
     Node *cursor = linked_list.head;
     
     while(cursor!=NULL){
+        printf("%s\n",(char*)cursor->data);
+        cursor = cursor->next;
+    }
+
+    printf("======== Circular Linked List ========\n");
+    CircularLinkedList circular_linked_list = circular_linked_list_constructor();
+    circular_linked_list.insert(&circular_linked_list, 0, "27", strlen("27"));
+    circular_linked_list.insert(&circular_linked_list, 1, "31", strlen("31"));
+
+    cursor = circular_linked_list.head;
+    for (int i = 0; i < 2; i++){
         printf("%s\n",(char*)cursor->data);
         cursor = cursor->next;
     }
