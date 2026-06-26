@@ -1,7 +1,7 @@
-#include "../Lists/LinkedList.h"
-#include "../Lists/CircularLinkedList.h"
-#include "../Lists/Queue.h"
-#include "../Lists/Stack.h"
+#include "Lists/LinkedList.h"
+#include "Lists/CircularLinkedList.h"
+#include "Lists/Queue.h"
+#include "Lists/Stack.h"
 
 #include <string.h>
 #include <stdio.h>
